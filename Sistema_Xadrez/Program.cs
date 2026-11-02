@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using tabuleiro;
 
 namespace Sistema_Xadrez
 {
@@ -10,6 +11,18 @@ namespace Sistema_Xadrez
     {
         static void Main(string[] args)
         {
+            // 1a camada) tabuleiro: elementos básicos do tabuleiro
+            // (peças, cor das peças, operações básicas)
+
+            // 2a camada) jogo de xadres: regras do jogo
+
+            // 3a camada) aplicação: interação com o usuário
+            // no modo console e executar o jogo
+
+            Posicao p = new Posicao(3, 4);
+
+            Console.WriteLine(p);
+
         }
     }
 }
