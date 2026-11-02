@@ -4,6 +4,8 @@ namespace tabuleiro
 {
     class Tabuleiro
     {
+        // camada tabuleiro
+
         public int linhas { get; set; }
         public int colunas { get; set; }
         private Peca[,] pecas;
@@ -16,5 +18,11 @@ namespace tabuleiro
         }
 
         public Peca peca(int linha, int coluna) => pecas[linha, coluna];
+
+        public void colocarPeca(Peca p, Posicao pos)
+        {
+            pecas[pos.linha, pos.coluna] = p; // jogando a peca na coordenada dentro da matriz de pecas
+            p.posicao = pos;
+        }
     }
 }

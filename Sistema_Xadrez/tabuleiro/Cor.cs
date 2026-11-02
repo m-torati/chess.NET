@@ -4,6 +4,7 @@
     {
         // as cores das peças do jogo de xadrez
         Branca,
-        Preta
+        Preta,
+        Amarela
     }
 }

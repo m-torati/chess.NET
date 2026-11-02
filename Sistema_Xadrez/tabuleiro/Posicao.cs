@@ -12,7 +12,5 @@
         }
 
         public override string ToString() => linha + ", " + coluna;
-
-
     }
 }

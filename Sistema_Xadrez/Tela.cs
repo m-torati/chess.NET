@@ -14,7 +14,7 @@ namespace Sistema_Xadrez
                     if(tab.peca(i,j)==null)
                         Console.Write("- ");
                     else
-                        Console.Write(tab.peca(i,j) + " ");
+                        Console.Write(tab.peca(i,j).sigla() + " ");
                 }
                 Console.WriteLine();
             }
