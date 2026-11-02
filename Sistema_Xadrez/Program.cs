@@ -19,9 +19,9 @@ namespace Sistema_Xadrez
             // 3a camada) aplicação: interação com o usuário
             // no modo console e executar o jogo
 
-            Posicao p = new Posicao(3, 4);
-
-            Console.WriteLine(p);
+            Tabuleiro tab = new Tabuleiro(8, 8);
+            Tela.imprimirTabuleiro(tab);
+            Console.ReadLine();
 
         }
     }

@@ -1,12 +1,9 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace Sistema_Xadrez.tabuleiro
+﻿namespace tabuleiro
 {
-    internal class Cor
+    enum Cor 
     {
+        // as cores das peças do jogo de xadrez
+        Branca,
+        Preta
     }
 }
