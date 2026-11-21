@@ -24,6 +24,22 @@
 
         public abstract string sigla(); // onde será a sigla de cada peca no tabuleiro
 
+        public bool podeMoverPara(Posicao pos) => movimentosPossiveis()[pos.linha, pos.coluna];
+
+        public bool existeMovimentosPossiveis()
+        {
+            bool[,] mat = movimentosPossiveis();
+            for(int i = 0; i<tab.linhas; i++) {
+                for(int j = 0; j<tab.colunas;j++) {
+                    if (mat[i, j])
+                        return true;
+                }
+            }
+            return false;
+        }
+
+
+
         public abstract bool[,] movimentosPossiveis(); 
         // operacao que toda peca terá
         // definindo aonde elas poderao se locomover
