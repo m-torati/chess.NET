@@ -23,5 +23,9 @@
         }
 
         public abstract string sigla(); // onde será a sigla de cada peca no tabuleiro
+
+        public abstract bool[,] movimentosPossiveis(); 
+        // operacao que toda peca terá
+        // definindo aonde elas poderao se locomover
     }
 }
