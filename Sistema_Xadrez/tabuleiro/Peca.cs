@@ -17,6 +17,11 @@
             this.qtdMovimentos = 0; // zero movimentos no começo
         }
 
+        public void incrementarMovimentos()
+        {
+            qtdMovimentos++;
+        }
+
         public abstract string sigla(); // onde será a sigla de cada peca no tabuleiro
     }
 }
