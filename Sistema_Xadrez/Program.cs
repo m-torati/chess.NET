@@ -8,6 +8,7 @@ namespace Sistema_Xadrez
     {
         static void Main(string[] args)
         {
+            /*
             try
             {
                 // 1a camada) tabuleiro: elementos básicos do tabuleiro
@@ -31,6 +32,12 @@ namespace Sistema_Xadrez
             {
                 Console.WriteLine(e.Message);
             }
+            */
+
+            PosicaoXadrez pos = new PosicaoXadrez('c', 7);
+            Console.WriteLine(pos);
+
+            Console.WriteLine(pos.toPosicao());
             Console.ReadLine();
         }
     }
