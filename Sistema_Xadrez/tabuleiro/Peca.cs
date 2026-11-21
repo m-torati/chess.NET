@@ -24,6 +24,8 @@
 
         public abstract string sigla(); // onde será a sigla de cada peca no tabuleiro
 
+        public override string ToString() => sigla();
+
         public bool podeMoverPara(Posicao pos) => movimentosPossiveis()[pos.linha, pos.coluna];
 
         public bool existeMovimentosPossiveis()
@@ -37,8 +39,6 @@
             }
             return false;
         }
-
-
 
         public abstract bool[,] movimentosPossiveis(); 
         // operacao que toda peca terá
