@@ -17,6 +17,12 @@
             this.qtdMovimentos = 0; // zero movimentos no começo
         }
 
+        protected bool podeMover(Posicao pos)
+        {
+            Peca p = tab.peca(pos);
+            return p == null || p.cor != cor;
+        }
+
         public void incrementarMovimentos() { qtdMovimentos++; }
 
         public void decrementarMovimentos() { qtdMovimentos--; }
