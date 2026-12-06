@@ -17,21 +17,15 @@
             this.qtdMovimentos = 0; // zero movimentos no começo
         }
 
-        public void incrementarMovimentos()
-        {
-            qtdMovimentos++;
-        }
+        public void incrementarMovimentos() { qtdMovimentos++; }
 
-        public void decrementarMovimentos()
-        {
-            qtdMovimentos--;
-        }
+        public void decrementarMovimentos() { qtdMovimentos--; }
 
         public abstract string sigla(); // onde será a sigla de cada peca no tabuleiro
 
         public override string ToString() => sigla();
 
-        public bool podeMoverPara(Posicao pos) => movimentosPossiveis()[pos.linha, pos.coluna];
+        public bool movimentoPossivel(Posicao pos) => movimentosPossiveis()[pos.linha, pos.coluna];
 
         public bool existeMovimentosPossiveis()
         {
