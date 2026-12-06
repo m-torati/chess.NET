@@ -55,6 +55,8 @@ namespace Sistema_Xadrez
                         Console.ReadKey();
                     }
                 }
+                Console.Clear() ;
+                Tela.imprimirPartida(partida);
             }
             catch (TabuleiroException e)
             {
