@@ -22,6 +22,11 @@
             qtdMovimentos++;
         }
 
+        public void decrementarMovimentos()
+        {
+            qtdMovimentos--;
+        }
+
         public abstract string sigla(); // onde será a sigla de cada peca no tabuleiro
 
         public override string ToString() => sigla();
