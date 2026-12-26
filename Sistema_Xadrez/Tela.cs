@@ -15,7 +15,7 @@ namespace Sistema_Xadrez
             Console.WriteLine("Turno: " + partida.turno);
 
             if(!partida.terminada) {
-                Console.WriteLine("Aguardando jogada " + partida.jogadorAtual);
+                Console.WriteLine("Aguardando jogada: " + partida.jogadorAtual);
                 if (partida.xeque) Console.WriteLine("XEQUE!");
             }
             else
@@ -58,7 +58,7 @@ namespace Sistema_Xadrez
                 }
                 Console.WriteLine();
             }
-            Console.WriteLine("   A B C D E F G H ");
+            Console.WriteLine("\n   A B C D E F G H ");
             Console.WriteLine();
         }
 
@@ -81,7 +81,7 @@ namespace Sistema_Xadrez
                 }
                 Console.WriteLine();
             }
-            Console.WriteLine("   A B C D E F G H ");
+            Console.WriteLine("\n   A B C D E F G H ");
             Console.BackgroundColor = fundoOriginal;
             Console.WriteLine();
         }
