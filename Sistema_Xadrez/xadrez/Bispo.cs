@@ -5,7 +5,6 @@ namespace xadrez
     {
         public Bispo(Tabuleiro tab, Cor cor) : base(tab, cor) { }
         public override string sigla() => "B";
-
         public override bool[,] movimentosPossiveis()
         {
             bool[,] mat = new bool[tab.linhas, tab.colunas];

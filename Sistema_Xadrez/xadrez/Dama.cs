@@ -4,7 +4,6 @@ namespace xadrez
     class Dama : Peca
     {
         public Dama(Tabuleiro tab, Cor cor) : base(tab, cor) { }
-
         public override bool[,] movimentosPossiveis()
         {
             bool[,] mat = new bool[tab.linhas, tab.colunas];
@@ -101,7 +100,6 @@ namespace xadrez
 
             return mat;
         }
-
         public override string sigla() => "D";
     }
 }

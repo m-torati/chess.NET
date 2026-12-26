@@ -58,7 +58,7 @@ namespace Sistema_Xadrez
                 }
                 Console.WriteLine();
             }
-            Console.WriteLine("\n   A B C D E F G H ");
+            Console.WriteLine("   a b c d e f g h ");
             Console.WriteLine();
         }
 
@@ -81,7 +81,7 @@ namespace Sistema_Xadrez
                 }
                 Console.WriteLine();
             }
-            Console.WriteLine("\n   A B C D E F G H ");
+            Console.WriteLine("   a b c d e f g h ");
             Console.BackgroundColor = fundoOriginal;
             Console.WriteLine();
         }
